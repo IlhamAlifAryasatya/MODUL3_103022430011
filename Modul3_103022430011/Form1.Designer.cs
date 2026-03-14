@@ -118,6 +118,7 @@
             btnConvert.TabIndex = 8;
             btnConvert.Text = "Convert";
             btnConvert.UseVisualStyleBackColor = true;
+            btnConvert.Click += btnConvert_Click;
             // 
             // Form1
             // 
